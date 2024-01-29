@@ -15,7 +15,7 @@
     "dapp"
   ],
   "scripts": {
-    "build": "webpack --mode=production",
+    "build": "node init && webpack --mode=production",
     "lint": "run-p lint:*",
     "lint-fix": "run-p 'lint:* -- --fix'",
     "lint:js": "eslint .",
