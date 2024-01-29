@@ -28,10 +28,10 @@
     "dapp"
   ],
   "scripts": {
-    "start": "run-p devtools \"dev {@}\" --",
+    "start": "node init && run-p devtools \"dev {@}\" --",
     "generate:validators": "ts-node background/generate-validators.ts",
-    "build": "webpack --mode=production",
-    "dev": "patch-package && webpack --mode=development --watch",
+    "build": "node init && webpack --mode=production",
+    "dev": "node init && patch-package && webpack --mode=development --watch",
     "devtools": "redux-devtools --hostname=localhost --port=8000",
     "lint": "run-p lint:*",
     "lint-fix": "run-p lint:*:fix",
